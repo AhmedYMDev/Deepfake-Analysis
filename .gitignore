@@ -1,0 +1,25 @@
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Poids et données : trop lourds pour GitHub et soumis aux licences des datasets / de SBI
+checkpoints/*
+!checkpoints/README.md
+*.pt
+*.pth
+*.tar
+*.onnx
+*.npy
+*.npz
+*.mp4
+*.wav
+*.flac
+
+# Sorties Kaggle téléchargées
+face_outputs/
+voice_outputs/
+fusion_outputs/

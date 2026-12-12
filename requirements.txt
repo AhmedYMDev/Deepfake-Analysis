@@ -1,0 +1,21 @@
+# Core scientific & numerical stack
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+
+# Deep learning (Vision + Audio) — SBI EfficientNet-B4, ResNet-18, Wav2Vec 2.0
+torch>=2.2.0
+torchvision>=0.17.0
+efficientnet-pytorch>=0.7.1
+transformers>=4.40.0
+
+# Video / Face / Audio preprocessing (détecteur visage = YuNet intégré à OpenCV >= 4.8)
+opencv-python-headless>=4.8.0
+librosa>=0.10.2
+soundfile>=0.12.1
+
+# Web App & testing (ffmpeg doit être installé : brew install ffmpeg)
+streamlit>=1.50.0
+pytest>=8.0.0
